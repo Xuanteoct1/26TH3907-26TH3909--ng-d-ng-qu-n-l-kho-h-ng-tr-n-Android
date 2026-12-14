@@ -1,165 +1,110 @@
-
 <?xml version="1.0" encoding="utf-8"?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F4F6F8"
-    android:fillViewport="true">
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F8FAFC">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Quản Lý Kho Hàng"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#0F172A" />
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:padding="18dp">
+        android:layout_marginTop="12dp"
+        android:orientation="horizontal"
+        android:weightSum="3">
 
         <TextView
-            android:layout_width="match_parent"
+            android:id="@+id/tvTotalProducts"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:text="QUẢN LÝ KHO HÀNG"
-            android:textColor="#173B57"
-            android:textSize="24sp"
+            android:layout_weight="1"
+            android:background="#FFFFFF"
+            android:padding="10dp"
+            android:layout_marginEnd="4dp"
+            android:text="Mặt hàng: 0"
             android:textStyle="bold"
-            android:paddingBottom="6dp" />
+            android:textColor="#1E3A8A" />
 
         <TextView
-            android:layout_width="match_parent"
+            android:id="@+id/tvTotalStock"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:text="Theo dõi sản phẩm và giao dịch nhập - xuất"
-            android:textColor="#607080"
-            android:textSize="14sp"
-            android:paddingBottom="16dp" />
+            android:layout_weight="1"
+            android:background="#FFFFFF"
+            android:padding="10dp"
+            android:layout_marginHorizontal="4dp"
+            android:text="Tổng tồn: 0"
+            android:textStyle="bold"
+            android:textColor="#047857" />
 
-        <LinearLayout
-            android:layout_width="match_parent"
+        <TextView
+            android:id="@+id/tvLowStock"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:weightSum="2">
+            android:layout_weight="1"
+            android:background="#FFFFFF"
+            android:padding="10dp"
+            android:layout_marginStart="4dp"
+            android:text="Sắp hết: 0"
+            android:textStyle="bold"
+            android:textColor="#DC2626" />
+    </LinearLayout>
 
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="92dp"
-                android:layout_weight="1"
-                android:layout_marginEnd="6dp"
-                android:background="#FFFFFF"
-                android:gravity="center"
-                android:orientation="vertical">
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="TỔNG SẢN PHẨM"
-                    android:textColor="#607080"
-                    android:textSize="12sp" />
-
-                <TextView
-                    android:id="@+id/tvTotalProducts"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="0"
-                    android:textColor="#173B57"
-                    android:textSize="28sp"
-                    android:textStyle="bold" />
-            </LinearLayout>
-
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="92dp"
-                android:layout_weight="1"
-                android:layout_marginStart="6dp"
-                android:background="#FFFFFF"
-                android:gravity="center"
-                android:orientation="vertical">
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="TỔNG TỒN KHO"
-                    android:textColor="#607080"
-                    android:textSize="12sp" />
-
-                <TextView
-                    android:id="@+id/tvTotalQuantity"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="0"
-                    android:textColor="#13845B"
-                    android:textSize="28sp"
-                    android:textStyle="bold" />
-            </LinearLayout>
-
-        </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:orientation="horizontal">
 
         <Button
             android:id="@+id/btnAddProduct"
-            android:layout_width="match_parent"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            android:text="+ Thêm sản phẩm" />
-
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal">
-
-            <Button
-                android:id="@+id/btnStockIn"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:layout_marginEnd="5dp"
-                android:text="Nhập kho" />
-
-            <Button
-                android:id="@+id/btnStockOut"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:layout_marginStart="5dp"
-                android:text="Xuất kho" />
-
-        </LinearLayout>
+            android:layout_weight="1"
+            android:layout_marginEnd="6dp"
+            android:text="+ Thêm SP" />
 
         <Button
-            android:id="@+id/btnHistory"
-            android:layout_width="match_parent"
+            android:id="@+id/btnStockIO"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:text="Xem lịch sử giao dịch" />
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="DANH SÁCH SẢN PHẨM"
-            android:textColor="#173B57"
-            android:textStyle="bold"
-            android:textSize="17sp"
-            android:paddingTop="18dp"
-            android:paddingBottom="8dp" />
-
-        <EditText
-            android:id="@+id/edtSearch"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="Tìm theo tên sản phẩm..."
-            android:inputType="text"
-            android:padding="12dp"
-            android:background="#FFFFFF" />
-
-        <ListView
-            android:id="@+id/lvProducts"
-            android:layout_width="match_parent"
-            android:layout_height="360dp"
-            android:divider="#DCE2E7"
-            android:dividerHeight="1dp"
-            android:background="#FFFFFF"
-            android:padding="4dp" />
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Chạm vào sản phẩm để sửa hoặc xóa."
-            android:textColor="#718096"
-            android:textSize="12sp"
-            android:paddingTop="8dp" />
-
+            android:layout_weight="1"
+            android:layout_marginStart="6dp"
+            android:text="Nhập / Xuất" />
     </LinearLayout>
-</ScrollView>
+
+    <EditText
+        android:id="@+id/etSearch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:background="#FFFFFF"
+        android:padding="10dp"
+        android:hint="Tìm theo tên sản phẩm..."
+        android:inputType="text" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Danh sách sản phẩm (chạm để Sửa / Xóa):"
+        android:textSize="13sp"
+        android:textColor="#475569" />
+
+    <ListView
+        android:id="@+id/lvProducts"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="6dp"
+        android:background="#FFFFFF" />
+
+</LinearLayout>
